@@ -1,5 +1,3 @@
-Ingénieur logiciel · Epitech · [LinkedIn](https://www.linkedin.com/in/rayan-ouerdane)
-
 ## Compte GitHub
 
 Mon compte précédent, a été suspendu.
