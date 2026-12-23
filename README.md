@@ -4,7 +4,7 @@ Ingénieur logiciel · Epitech · [LinkedIn](https://www.linkedin.com/in/rayan-o
 
 ## Compte GitHub
 
-Mon compte précédent, [@Rayan-ouer](https://github.com/Rayan-ouer), a été suspendu.
+Mon compte précédent, a été suspendu.
 Cette page (`@usr-rayan`) est le compte que j’utilise actuellement.
 L’historique public, les dépôts et le graphe de contributions de l’ancien compte ne sont plus visibles.
 
@@ -17,7 +17,7 @@ Contact : rayan.ouerdane@epitech.eu
 
 ## GitHub account
 
-My previous account, [@Rayan-ouer](https://github.com/Rayan-ouer), was suspended.
+My previous account, was suspended.
 This page (`@usr-rayan`) is the account I currently use.
 The public history, repositories, and contribution graph from the previous account are no longer visible.
 
