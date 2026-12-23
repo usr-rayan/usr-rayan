@@ -13,8 +13,6 @@ Les projets ci-dessous restent consultables, indépendamment de ce profil :
 - [Debtlint](https://github.com/PoCInnovation/Debtlint) : outil Rust de détection de code dupliqué, publié sur crates.io
 - [AREA](https://github.com/skl1017/Area) : plateforme d’automatisation en micro-services
 
-Contact : rayan.ouerdane@epitech.eu
-
 ## GitHub account
 
 My previous account, was suspended.
